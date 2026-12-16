@@ -1,0 +1,12 @@
+{
+  "name": "lich-am-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vietnamese Lunar Calendar Liquid Glass transparent overlay wallpaper generator for iPhone 12 Pro Max",
+  "scripts": {
+    "test": "node --test test/lunar.test.mjs",
+    "render": "node src/render.mjs",
+    "render:preview": "node src/render.mjs --preview"
+  }
+}

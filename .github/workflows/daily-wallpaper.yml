@@ -1,0 +1,51 @@
+name: Daily Lunar Overlay
+
+on:
+  schedule:
+    # 17:01 UTC = 00:01 Asia/Ho_Chi_Minh (UTC+7)
+    - cron: '1 17 * * *'
+  workflow_dispatch:
+    inputs:
+      lat:
+        description: 'GPS Latitude from iPhone'
+        required: false
+        default: ''
+      lon:
+        description: 'GPS Longitude from iPhone'
+        required: false
+        default: ''
+      city:
+        description: 'City name from iPhone'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run Lunar Calendar & Weather unit tests
+        run: npm test
+      - name: Render daily transparent overlay PNG (1284x2778)
+        env:
+          INPUT_LAT: ${{ inputs.lat }}
+          INPUT_LON: ${{ inputs.lon }}
+          INPUT_CITY: ${{ inputs.city }}
+        run: |
+          ARGS="--preview"
+          [ -n "$INPUT_LAT" ] && ARGS="$ARGS --lat=$INPUT_LAT"
+          [ -n "$INPUT_LON" ] && ARGS="$ARGS --lon=$INPUT_LON"
+          [ -n "$INPUT_CITY" ] && ARGS="$ARGS --city=$INPUT_CITY"
+          node src/render.mjs $ARGS
+      - name: Commit updated daily PNG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/overlay.png out/preview.png out/today.json
+          git diff --cached --quiet || (git commit -m "chore: update daily lunar overlay $(TZ=Asia/Ho_Chi_Minh date +%F)" && git push)
