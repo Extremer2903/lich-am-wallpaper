@@ -20,18 +20,19 @@ Mở app **Phím tắt (Shortcuts)** → bấm **`+`** → đặt tên **`Cap Nh
 1. **Tìm ảnh (Find Photos):**
    - Bộ lọc: **Album là `LockScreen-HomNay`**
 2. **Xóa ảnh (Delete Photos):** xóa toàn bộ ảnh cũ của hôm qua trong `LockScreen-HomNay`.
-3. **Lấy nội dung của URL (Get Contents of URL):**
-   - URL: `https://lich-am-gps.hoangminh-kmt.workers.dev/overlay.png`
-4. **Đặt biến (Set Variable):** đặt tên biến là **`TheLich`**.
-5. **Tìm ảnh (Find Photos):**
+3. **URL:** dán `https://lich-am-gps.hoangminh-kmt.workers.dev/overlay.png` *(tạo bước `URL` riêng để không bị dính biến `Ảnh` từ bước Xóa ảnh ở trên)*.
+4. **Lấy nội dung của URL (Get Contents of URL):** tự lấy từ bước `URL` ngay phía trên.
+5. **Đặt biến (Set Variable):** đặt tên biến là **`TheLich`**.
+6. **Tìm ảnh (Find Photos):**
    - Bộ lọc: **Album là `AnhVo`**
    - Sắp xếp theo: **Ngẫu nhiên (Random)**
    - Bật **Giới hạn (Limit)** → chọn **`15` ảnh**.
-6. **Lặp lại với từng mục (Repeat with Each)** trong kết quả bước 5:
-   - **Thay đổi kích cỡ hình ảnh (Resize Image):** `Repeat Item` → Rộng **`1284`**, Cao **`2778`** (hoặc dùng **Crop Image** `1284×2778` căn giữa để không méo ảnh).
+7. **Lặp lại với từng mục (Repeat with Each)** trong kết quả bước 6:
+   - **Thay đổi kích cỡ hình ảnh (Resize Image):** `Repeat Item` → để trống **Chiều rộng (Tự động)**, chỉ điền **Chiều cao = `2778`** *(giữ nguyên tỷ lệ ảnh gốc, tránh bị crop zoom cận)*.
+   - **Cắt xén hình ảnh (Crop Image):** cắt kết quả bước trên về Rộng **`1284`**, Cao **`2778`**, vị trí **Giữa (Center)**.
    - **Lớp phủ hình ảnh (Overlay Image):** phủ **`TheLich`** lên ảnh vừa cắt (tắt *Hiển thị trình chỉnh sửa ảnh / Show Image Editor*, vị trí **Giữa / Center**, độ mờ **100%**).
    - **Lưu vào Album ảnh (Save to Photo Album):** lưu vào **`LockScreen-HomNay`**.
-7. Kết thúc **Lặp lại (End Repeat)**.
+8. Kết thúc **Lặp lại (End Repeat)**.
 
 ### Chế độ B — Thời tiết đổi theo đúng vị trí GPS của iPhone (khi đi tỉnh / du lịch)
 Chỉ cần chèn thêm 3 bước vào **đầu** Phím tắt ở trên (sau khi gắn 2 secret `GH_PAT` và `API_KEY` trên Cloudflare Worker `lich-am-gps`):
