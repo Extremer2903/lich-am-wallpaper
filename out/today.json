@@ -1,64 +1,64 @@
 {
   "info": {
     "solar": {
-      "day": 19,
+      "day": 20,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Bảy"
+      "weekday": "Chủ Nhật"
     },
     "lunar": {
-      "day": 11,
+      "day": 12,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461394
+      "jd": 2461395
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Đinh Mão",
+    "canChiDay": "Mậu Thìn",
     "hoangDao": [
-      {
-        "chi": "Tý",
-        "range": "23–1"
-      },
       {
         "chi": "Dần",
         "range": "3–5"
       },
       {
-        "chi": "Mão",
-        "range": "5–7"
+        "chi": "Thìn",
+        "range": "7–9"
       },
       {
-        "chi": "Ngọ",
-        "range": "11–13"
+        "chi": "Tỵ",
+        "range": "9–11"
       },
       {
-        "chi": "Mùi",
-        "range": "13–15"
+        "chi": "Thân",
+        "range": "15–17"
       },
       {
         "chi": "Dậu",
         "range": "17–19"
+      },
+      {
+        "chi": "Hợi",
+        "range": "21–23"
       }
     ],
     "badge": {
-      "kind": "rose",
-      "icon": "🧧",
-      "text": "Còn 49 ngày tới Tết Đinh Mùi"
+      "kind": "amber",
+      "icon": "🌕",
+      "text": "Còn 3 ngày tới Rằm"
     }
   },
-  "meme": "Tình bạn bền vững nhất là tình bạn gửi meme cho nhau mỗi ngày mà không cần giải thích.",
+  "meme": "Lúc cần tìm đồ thì cả nhà không thấy, lúc không cần nữa nó lại nằm chình ình trước mặt.",
   "weather": {
     "city": "TP.HCM",
     "icon": "🌦️",
-    "label": "Mưa phùn",
+    "label": "Mưa rào",
     "effect": "rain",
     "tempMin": 26,
-    "tempMax": 35,
-    "rainProb": 6,
-    "text": "TP.HCM 26°–35° · Mưa phùn · Mưa 6%"
+    "tempMax": 34,
+    "rainProb": 75,
+    "text": "TP.HCM 26°–34° · Mưa rào · Mưa 75%"
   },
   "season": "dong"
 }
