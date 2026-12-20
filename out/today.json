@@ -1,42 +1,42 @@
 {
   "info": {
     "solar": {
-      "day": 20,
+      "day": 21,
       "month": 12,
       "year": 2026,
-      "weekday": "Chủ Nhật"
+      "weekday": "Thứ Hai"
     },
     "lunar": {
-      "day": 12,
+      "day": 13,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461395
+      "jd": 2461396
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Mậu Thìn",
+    "canChiDay": "Kỷ Tỵ",
     "hoangDao": [
       {
-        "chi": "Dần",
-        "range": "3–5"
+        "chi": "Sửu",
+        "range": "1–3"
       },
       {
         "chi": "Thìn",
         "range": "7–9"
       },
       {
-        "chi": "Tỵ",
-        "range": "9–11"
+        "chi": "Ngọ",
+        "range": "11–13"
       },
       {
-        "chi": "Thân",
-        "range": "15–17"
+        "chi": "Mùi",
+        "range": "13–15"
       },
       {
-        "chi": "Dậu",
-        "range": "17–19"
+        "chi": "Tuất",
+        "range": "19–21"
       },
       {
         "chi": "Hợi",
@@ -46,19 +46,19 @@
     "badge": {
       "kind": "amber",
       "icon": "🌕",
-      "text": "Còn 3 ngày tới Rằm"
+      "text": "Còn 2 ngày tới Rằm"
     }
   },
-  "meme": "Lúc cần tìm đồ thì cả nhà không thấy, lúc không cần nữa nó lại nằm chình ình trước mặt.",
+  "meme": "Mỗi sáng mở mắt ra là lại thấy mình giỏi: giỏi chịu đựng tiếng chuông báo thức.",
   "weather": {
     "city": "TP.HCM",
-    "icon": "🌦️",
-    "label": "Mưa rào",
-    "effect": "rain",
-    "tempMin": 26,
-    "tempMax": 34,
-    "rainProb": 75,
-    "text": "TP.HCM 26°–34° · Mưa rào · Mưa 75%"
+    "icon": "☁️",
+    "label": "Nhiều mây",
+    "effect": "cloudy",
+    "tempMin": 25,
+    "tempMax": 32,
+    "rainProb": 27,
+    "text": "TP.HCM 25°–32° · Nhiều mây · Mưa 27%"
   },
   "season": "dong"
 }
