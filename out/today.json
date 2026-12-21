@@ -1,64 +1,64 @@
 {
   "info": {
     "solar": {
-      "day": 21,
+      "day": 22,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Hai"
+      "weekday": "Thứ Ba"
     },
     "lunar": {
-      "day": 13,
+      "day": 14,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461396
+      "jd": 2461397
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Kỷ Tỵ",
+    "canChiDay": "Canh Ngọ",
     "hoangDao": [
+      {
+        "chi": "Tý",
+        "range": "23–1"
+      },
       {
         "chi": "Sửu",
         "range": "1–3"
       },
       {
-        "chi": "Thìn",
-        "range": "7–9"
+        "chi": "Mão",
+        "range": "5–7"
       },
       {
         "chi": "Ngọ",
         "range": "11–13"
       },
       {
-        "chi": "Mùi",
-        "range": "13–15"
+        "chi": "Thân",
+        "range": "15–17"
       },
       {
-        "chi": "Tuất",
-        "range": "19–21"
-      },
-      {
-        "chi": "Hợi",
-        "range": "21–23"
+        "chi": "Dậu",
+        "range": "17–19"
       }
     ],
     "badge": {
       "kind": "amber",
       "icon": "🌕",
-      "text": "Còn 2 ngày tới Rằm"
+      "text": "Mai là ngày Rằm"
     }
   },
-  "meme": "Mỗi sáng mở mắt ra là lại thấy mình giỏi: giỏi chịu đựng tiếng chuông báo thức.",
+  "meme": "Đừng bao giờ tin dòng chữ “Chỉ còn 1 sản phẩm cuối cùng” lúc 11 giờ đêm.",
   "weather": {
     "city": "TP.HCM",
-    "icon": "☁️",
-    "label": "Nhiều mây",
-    "effect": "cloudy",
-    "tempMin": 25,
-    "tempMax": 32,
-    "rainProb": 27,
-    "text": "TP.HCM 25°–32° · Nhiều mây · Mưa 27%"
+    "icon": "🌦️",
+    "label": "Mưa phùn",
+    "effect": "rain",
+    "tempMin": 24,
+    "tempMax": 35,
+    "rainProb": 6,
+    "text": "TP.HCM 24°–35° · Mưa phùn · Mưa 6%"
   },
   "season": "dong"
 }
