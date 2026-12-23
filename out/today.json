@@ -1,55 +1,64 @@
 {
   "info": {
     "solar": {
-      "day": 23,
+      "day": 24,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Tư"
+      "weekday": "Thứ Năm"
     },
     "lunar": {
-      "day": 15,
+      "day": 16,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461398
+      "jd": 2461399
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Tân Mùi",
+    "canChiDay": "Nhâm Thân",
     "hoangDao": [
       {
-        "chi": "Dần",
-        "range": "3–5"
+        "chi": "Tý",
+        "range": "23–1"
       },
       {
-        "chi": "Mão",
-        "range": "5–7"
+        "chi": "Sửu",
+        "range": "1–3"
+      },
+      {
+        "chi": "Thìn",
+        "range": "7–9"
       },
       {
         "chi": "Tỵ",
         "range": "9–11"
       },
       {
-        "chi": "Thân",
-        "range": "15–17"
+        "chi": "Mùi",
+        "range": "13–15"
       },
       {
         "chi": "Tuất",
         "range": "19–21"
-      },
-      {
-        "chi": "Hợi",
-        "range": "21–23"
       }
     ],
     "badge": {
-      "kind": "gold",
-      "icon": "🌕",
-      "text": "Hôm nay Rằm Tháng 11"
+      "kind": "rose",
+      "icon": "🧧",
+      "text": "Còn 44 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Chân lý ăn nhậu: “Hôm nay uống ít thôi” là câu mở màn cho cuộc vui tới nửa đêm.",
-  "weather": null,
+  "meme": "Cắt tóc xong luôn có 3 giây im lặng đầy suy tư khi thợ hỏi “Đẹp không anh?”.",
+  "weather": {
+    "city": "TP.HCM",
+    "icon": "🌦️",
+    "label": "Mưa phùn",
+    "effect": "rain",
+    "tempMin": 25,
+    "tempMax": 35,
+    "rainProb": 24,
+    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 24%"
+  },
   "season": "dong"
 }
