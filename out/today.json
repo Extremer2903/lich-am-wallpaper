@@ -1,55 +1,55 @@
 {
   "info": {
     "solar": {
-      "day": 24,
+      "day": 25,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Năm"
+      "weekday": "Thứ Sáu"
     },
     "lunar": {
-      "day": 16,
+      "day": 17,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461399
+      "jd": 2461400
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Nhâm Thân",
+    "canChiDay": "Quý Dậu",
     "hoangDao": [
       {
         "chi": "Tý",
         "range": "23–1"
       },
       {
-        "chi": "Sửu",
-        "range": "1–3"
+        "chi": "Dần",
+        "range": "3–5"
       },
       {
-        "chi": "Thìn",
-        "range": "7–9"
+        "chi": "Mão",
+        "range": "5–7"
       },
       {
-        "chi": "Tỵ",
-        "range": "9–11"
+        "chi": "Ngọ",
+        "range": "11–13"
       },
       {
         "chi": "Mùi",
         "range": "13–15"
       },
       {
-        "chi": "Tuất",
-        "range": "19–21"
+        "chi": "Dậu",
+        "range": "17–19"
       }
     ],
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 44 ngày tới Tết Đinh Mùi"
+      "text": "Còn 43 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Cắt tóc xong luôn có 3 giây im lặng đầy suy tư khi thợ hỏi “Đẹp không anh?”.",
+  "meme": "Nghệ thuật trả giá ở chợ: quay lưng bước đi 3 bước là giá tự động giảm 30%.",
   "weather": {
     "city": "TP.HCM",
     "icon": "🌦️",
@@ -57,8 +57,8 @@
     "effect": "rain",
     "tempMin": 25,
     "tempMax": 35,
-    "rainProb": 24,
-    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 24%"
+    "rainProb": 97,
+    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 97%"
   },
   "season": "dong"
 }
