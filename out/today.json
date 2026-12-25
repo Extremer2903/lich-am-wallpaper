@@ -1,55 +1,55 @@
 {
   "info": {
     "solar": {
-      "day": 25,
+      "day": 26,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Sáu"
+      "weekday": "Thứ Bảy"
     },
     "lunar": {
-      "day": 17,
+      "day": 18,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461400
+      "jd": 2461401
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Quý Dậu",
+    "canChiDay": "Giáp Tuất",
     "hoangDao": [
-      {
-        "chi": "Tý",
-        "range": "23–1"
-      },
       {
         "chi": "Dần",
         "range": "3–5"
       },
       {
-        "chi": "Mão",
-        "range": "5–7"
+        "chi": "Thìn",
+        "range": "7–9"
       },
       {
-        "chi": "Ngọ",
-        "range": "11–13"
+        "chi": "Tỵ",
+        "range": "9–11"
       },
       {
-        "chi": "Mùi",
-        "range": "13–15"
+        "chi": "Thân",
+        "range": "15–17"
       },
       {
         "chi": "Dậu",
         "range": "17–19"
+      },
+      {
+        "chi": "Hợi",
+        "range": "21–23"
       }
     ],
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 43 ngày tới Tết Đinh Mùi"
+      "text": "Còn 42 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Nghệ thuật trả giá ở chợ: quay lưng bước đi 3 bước là giá tự động giảm 30%.",
+  "meme": "Điều kỳ diệu của ổ cắm điện: cắm đầu USB lần 1 sai, lật lại sai tiếp, lật lần 3 mới vừa.",
   "weather": {
     "city": "TP.HCM",
     "icon": "🌦️",
@@ -57,8 +57,8 @@
     "effect": "rain",
     "tempMin": 25,
     "tempMax": 35,
-    "rainProb": 97,
-    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 97%"
+    "rainProb": 75,
+    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 75%"
   },
   "season": "dong"
 }
