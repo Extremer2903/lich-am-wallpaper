@@ -1,42 +1,42 @@
 {
   "info": {
     "solar": {
-      "day": 26,
+      "day": 27,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Bảy"
+      "weekday": "Chủ Nhật"
     },
     "lunar": {
-      "day": 18,
+      "day": 19,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461401
+      "jd": 2461402
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Giáp Tuất",
+    "canChiDay": "Ất Hợi",
     "hoangDao": [
       {
-        "chi": "Dần",
-        "range": "3–5"
+        "chi": "Sửu",
+        "range": "1–3"
       },
       {
         "chi": "Thìn",
         "range": "7–9"
       },
       {
-        "chi": "Tỵ",
-        "range": "9–11"
+        "chi": "Ngọ",
+        "range": "11–13"
       },
       {
-        "chi": "Thân",
-        "range": "15–17"
+        "chi": "Mùi",
+        "range": "13–15"
       },
       {
-        "chi": "Dậu",
-        "range": "17–19"
+        "chi": "Tuất",
+        "range": "19–21"
       },
       {
         "chi": "Hợi",
@@ -46,19 +46,19 @@
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 42 ngày tới Tết Đinh Mùi"
+      "text": "Còn 41 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Điều kỳ diệu của ổ cắm điện: cắm đầu USB lần 1 sai, lật lại sai tiếp, lật lần 3 mới vừa.",
+  "meme": "Sáng thứ hai có lực hấp dẫn mạnh gấp 10 lần trọng lực Trái Đất.",
   "weather": {
     "city": "TP.HCM",
-    "icon": "🌦️",
-    "label": "Mưa phùn",
-    "effect": "rain",
-    "tempMin": 25,
-    "tempMax": 35,
-    "rainProb": 75,
-    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 75%"
+    "icon": "☁️",
+    "label": "Nhiều mây",
+    "effect": "cloudy",
+    "tempMin": 23,
+    "tempMax": 32,
+    "rainProb": 6,
+    "text": "TP.HCM 23°–32° · Nhiều mây · Mưa 6%"
   },
   "season": "dong"
 }
