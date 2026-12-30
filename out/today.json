@@ -1,64 +1,64 @@
 {
   "info": {
     "solar": {
-      "day": 30,
+      "day": 31,
       "month": 12,
       "year": 2026,
-      "weekday": "Thứ Tư"
+      "weekday": "Thứ Năm"
     },
     "lunar": {
-      "day": 22,
+      "day": 23,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461405
+      "jd": 2461406
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Mậu Dần",
+    "canChiDay": "Kỷ Mão",
     "hoangDao": [
       {
         "chi": "Tý",
         "range": "23–1"
       },
       {
-        "chi": "Sửu",
-        "range": "1–3"
+        "chi": "Dần",
+        "range": "3–5"
       },
       {
-        "chi": "Thìn",
-        "range": "7–9"
+        "chi": "Mão",
+        "range": "5–7"
       },
       {
-        "chi": "Tỵ",
-        "range": "9–11"
+        "chi": "Ngọ",
+        "range": "11–13"
       },
       {
         "chi": "Mùi",
         "range": "13–15"
       },
       {
-        "chi": "Tuất",
-        "range": "19–21"
+        "chi": "Dậu",
+        "range": "17–19"
       }
     ],
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 38 ngày tới Tết Đinh Mùi"
+      "text": "Còn 37 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Mỗi lần cân nặng đứng yên, tôi coi đó là một chiến thắng vang dội của ngành y học.",
+  "meme": "Đời người có 3 nỗi sợ: hết tiền, hết pin và vợ nhắn “Tối về nói chuyện”.",
   "weather": {
     "city": "TP.HCM",
-    "icon": "🌦️",
-    "label": "Mưa phùn",
-    "effect": "rain",
-    "tempMin": 24,
-    "tempMax": 34,
-    "rainProb": 8,
-    "text": "TP.HCM 24°–34° · Mưa phùn · Mưa 8%"
+    "icon": "☁️",
+    "label": "Nhiều mây",
+    "effect": "cloudy",
+    "tempMin": 25,
+    "tempMax": 35,
+    "rainProb": 0,
+    "text": "TP.HCM 25°–35° · Nhiều mây · Mưa 0%"
   },
   "season": "dong"
 }
