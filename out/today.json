@@ -1,64 +1,64 @@
 {
   "info": {
     "solar": {
-      "day": 31,
-      "month": 12,
-      "year": 2026,
-      "weekday": "Thứ Năm"
+      "day": 1,
+      "month": 1,
+      "year": 2027,
+      "weekday": "Thứ Sáu"
     },
     "lunar": {
-      "day": 23,
+      "day": 24,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461406
+      "jd": 2461407
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Kỷ Mão",
+    "canChiDay": "Canh Thìn",
     "hoangDao": [
-      {
-        "chi": "Tý",
-        "range": "23–1"
-      },
       {
         "chi": "Dần",
         "range": "3–5"
       },
       {
-        "chi": "Mão",
-        "range": "5–7"
+        "chi": "Thìn",
+        "range": "7–9"
       },
       {
-        "chi": "Ngọ",
-        "range": "11–13"
+        "chi": "Tỵ",
+        "range": "9–11"
       },
       {
-        "chi": "Mùi",
-        "range": "13–15"
+        "chi": "Thân",
+        "range": "15–17"
       },
       {
         "chi": "Dậu",
         "range": "17–19"
+      },
+      {
+        "chi": "Hợi",
+        "range": "21–23"
       }
     ],
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 37 ngày tới Tết Đinh Mùi"
+      "text": "Còn 36 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Đời người có 3 nỗi sợ: hết tiền, hết pin và vợ nhắn “Tối về nói chuyện”.",
+  "meme": "Hỏi đường ở Việt Nam: “Cứ đi thẳng, quẹo trái, thấy cây xoài hỏi tiếp” — chuẩn không cần chỉnh.",
   "weather": {
     "city": "TP.HCM",
-    "icon": "☁️",
-    "label": "Nhiều mây",
-    "effect": "cloudy",
-    "tempMin": 25,
+    "icon": "🌦️",
+    "label": "Mưa phùn",
+    "effect": "rain",
+    "tempMin": 26,
     "tempMax": 35,
-    "rainProb": 0,
-    "text": "TP.HCM 25°–35° · Nhiều mây · Mưa 0%"
+    "rainProb": 4,
+    "text": "TP.HCM 26°–35° · Mưa phùn · Mưa 4%"
   },
   "season": "dong"
 }
