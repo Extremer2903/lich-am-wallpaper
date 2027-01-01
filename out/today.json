@@ -1,42 +1,42 @@
 {
   "info": {
     "solar": {
-      "day": 1,
+      "day": 2,
       "month": 1,
       "year": 2027,
-      "weekday": "Thứ Sáu"
+      "weekday": "Thứ Bảy"
     },
     "lunar": {
-      "day": 24,
+      "day": 25,
       "month": 11,
       "year": 2026,
       "leap": false,
-      "jd": 2461407
+      "jd": 2461408
     },
     "lunarMonthLabel": "Tháng 11",
     "canChiYear": "Bính Ngọ",
     "canChiMonth": "Canh Tý",
-    "canChiDay": "Canh Thìn",
+    "canChiDay": "Tân Tỵ",
     "hoangDao": [
       {
-        "chi": "Dần",
-        "range": "3–5"
+        "chi": "Sửu",
+        "range": "1–3"
       },
       {
         "chi": "Thìn",
         "range": "7–9"
       },
       {
-        "chi": "Tỵ",
-        "range": "9–11"
+        "chi": "Ngọ",
+        "range": "11–13"
       },
       {
-        "chi": "Thân",
-        "range": "15–17"
+        "chi": "Mùi",
+        "range": "13–15"
       },
       {
-        "chi": "Dậu",
-        "range": "17–19"
+        "chi": "Tuất",
+        "range": "19–21"
       },
       {
         "chi": "Hợi",
@@ -46,19 +46,19 @@
     "badge": {
       "kind": "rose",
       "icon": "🧧",
-      "text": "Còn 36 ngày tới Tết Đinh Mùi"
+      "text": "Còn 35 ngày tới Tết Đinh Mùi"
     }
   },
-  "meme": "Hỏi đường ở Việt Nam: “Cứ đi thẳng, quẹo trái, thấy cây xoài hỏi tiếp” — chuẩn không cần chỉnh.",
+  "meme": "Sự thật phũ phàng: đồ ăn càng ngon thì calo càng cao, đồ ăn càng tốt thì càng nhạt.",
   "weather": {
     "city": "TP.HCM",
     "icon": "🌦️",
     "label": "Mưa phùn",
     "effect": "rain",
-    "tempMin": 26,
+    "tempMin": 25,
     "tempMax": 35,
-    "rainProb": 4,
-    "text": "TP.HCM 26°–35° · Mưa phùn · Mưa 4%"
+    "rainProb": 31,
+    "text": "TP.HCM 25°–35° · Mưa phùn · Mưa 31%"
   },
   "season": "dong"
 }
